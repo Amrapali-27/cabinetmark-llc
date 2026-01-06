@@ -399,8 +399,14 @@ footer {
   font-size: 16px;
   font-family: var(--font-family);
 }
+.footer-links li:hover{
+  color: var(--secondary-color);
+}
 .social-icons a {
   padding: 12px;
+}
+.social-icons > .icons:hover{
+  color: var(--secondary-color);
 }
 .footer-bottom {
   border-top: 1px solid #eee;
@@ -411,6 +417,9 @@ footer {
   font-size: 18px;
   font-family: var(--font-family);
   color: #5e5e5e;
+}
+.footer-bottom a:hover{
+  color: var(--secondary-color);
 }
 
 /* Media Queries */
